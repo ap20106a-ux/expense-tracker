@@ -1,0 +1,9 @@
+sqlalchemy>=2.0
+fastapi
+uvicorn
+pyjwt
+bcrypt
+python-multipart
+streamlit
+requests
+pandas
